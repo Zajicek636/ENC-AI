@@ -18,8 +18,9 @@ Pracovní a informační prostor pro předmět ENC-AI: podklady z přednášek, 
 | [05](tydny/05/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/05/prednaska/TEORIE.md) | [Vacuum World 3×3](tydny/05/cviceni/SHRNUTI.md); základní úkoly vyplněny, výzva A nevyplněna |
 | [06](tydny/06/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/06/prednaska/TEORIE.md) | [Iterované vězňovo dilema a evoluční strategie](tydny/06/cviceni/SHRNUTI.md); notebook a Python moduly |
 | [07](tydny/07/README.md) | Přednáška nedodána. K dispozici je [výtah ze cvičení](tydny/07/prednaska/TEORIE.md). | [BDI agenti v AgentSpeaku a Jasonu](tydny/07/cviceni/SHRNUTI.md) (pracovní list se zadáním) |
+| [08](tydny/08/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/08/prednaska/TEORIE.md) | [BDI agenti v Pythonu: `cleaning-robots` a `gold-miners-II`](tydny/08/cviceni/SHRNUTI.md); nevyplněný notebook |
 
-Přednášky a cvičení řadíme podle jejich vlastních čísel; jejich témata se ve stejném řádku nemusí shodovat. Tematicky souvisejí přednáška 01 a cvičení 03, přednáška 02 a cvičení 04, přednáška 03 a cvičení 05. Souhrn přednášek ke zkoušce je dostupný jako [Markdown](<zkouska/Cviko 1.md>) a [PDF](<zkouska/Cviko 1.pdf>).
+Přednášky a cvičení řadíme podle jejich vlastních čísel; jejich témata se ve stejném řádku nemusí shodovat. Tematicky souvisejí přednáška 01 a cvičení 03, přednáška 02 a cvičení 04, přednáška 03 a cvičení 05; cvičení 08 navazuje na cvičení 07. Souhrn přednášek ke zkoušce je dostupný jako [Markdown](<zkouska/Cviko 1.md>) a [PDF](<zkouska/Cviko 1.pdf>).
 
 Další týdny přibudou po dodání materiálů. Přítomnost řešení neznamená potvrzené odevzdání ani ověření správnosti.
 

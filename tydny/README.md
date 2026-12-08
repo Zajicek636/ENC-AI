@@ -14,7 +14,7 @@ K dispozici jsou přednášky 01–04 a podklady ke cvičením 03–09. Předná
 | [06](06/README.md) | Přednáška nedodána; [výtah teorie ze cvičení](06/prednaska/TEORIE.md) | [Iterované vězňovo dilema a evoluční strategie](06/cviceni/SHRNUTI.md); řešení přítomno, odevzdání neověřeno |
 | [07](07/README.md) | Přednáška nedodána. K dispozici je [výtah ze cvičení](07/prednaska/TEORIE.md). | [BDI agenti v AgentSpeaku a Jasonu](07/cviceni/SHRNUTI.md) (pracovní list se zadáním) |
 | [08](08/README.md) | Přednáška nedodána; [výtah teorie ze cvičení](08/prednaska/TEORIE.md) | [BDI agenti v Pythonu: `cleaning-robots` a `gold-miners-II`](08/cviceni/SHRNUTI.md); nevyplněný notebook bez výstupů |
-| [09](09/README.md) | Přednáška nedodána; [výtah teorie ze cvičení](09/prednaska/TEORIE.md) | [Multiagentní zpětnovazební učení (Level-Based Foraging)](09/cviceni/SHRNUTI.md); nevyplněný notebook bez výstupů |
+| [09](09/README.md) | Přednáška nedodána; [výtah teorie ze cvičení](09/prednaska/TEORIE.md) | [Multiagentní zpětnovazební učení (Level-Based Foraging)](09/cviceni/SHRNUTI.md); řešení doplněno, notebook bez výstupů, odevzdání neověřeno |
 
 Tematické propojení pro studium:
 

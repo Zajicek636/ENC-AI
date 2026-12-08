@@ -22,7 +22,9 @@ Pracovní list semináře 09 se věnuje multiagentnímu zpětnovazebnímu učen�
 
 ## Stav dodaných podkladů
 
-Notebook obsahuje 17 buněk, z toho 7 s kódem. Žádná buňka nemá uložený výstup ani číslo spuštění. Metody k doplnění obsahují `TODO`, `CooperativePlannerAgent.action()` a `_local_state()` vyvolávají `NotImplementedError` a evaluace úrovní 1–3 jsou zakomentované. Odpovědi a naměřené hodnoty mají zástupný text `________`. Jde o nevyplněné zadání; řešení, výsledky ani odevzdání nejsou doloženy.
+Notebook obsahuje 17 buněk, z toho 7 s kódem. Části `TODO` úrovní 1–3 jsou doplněné, evaluace odkomentované a volání `render_history()` zakomentovaná. Odpovědi a naměřené hodnoty jsou vyplněné; první otázka sebereflexe zůstala prázdná. Hodnoty pocházejí z jednoho běhu kódových buněk mimo Jupyter se zástupnými moduly `matplotlib` a `IPython`, bez pevného seedu. Notebook proto nemá uložené výstupy ani grafy a křivky učení jsou popsány průměry po 50 epizodách. Odevzdání ani hodnocení nejsou doloženy.
+
+Původní zadání je zachováno v historii gitu (commit `5eb437f`).
 
 Podle kontrolního seznamu se povinná část (úrovně 1 a 2) kontroluje po odevzdání notebooku po semináři.
 

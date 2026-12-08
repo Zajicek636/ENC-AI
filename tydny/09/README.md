@@ -6,4 +6,4 @@
 
 **Přednáška 09.** Samostatné podklady zatím chybí. K dispozici je [výtah teorie ze cvičení](prednaska/TEORIE.md). [Přehled přednáškových podkladů](prednaska/SHRNUTI.md)
 
-Dodaný notebook je nevyplněné zadání bez uložených výstupů. [Místní pokyny pro práci](AGENTS.md)
+Notebook obsahuje doplněné řešení úrovní 1–3 a odpovědi; uložené výstupy chybí a odevzdání není doloženo. [Místní pokyny pro práci](AGENTS.md)

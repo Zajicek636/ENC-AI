@@ -19,7 +19,7 @@ Pracovní a informační prostor pro předmět ENC-AI: podklady z přednášek, 
 | [06](tydny/06/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/06/prednaska/TEORIE.md) | [Iterované vězňovo dilema a evoluční strategie](tydny/06/cviceni/SHRNUTI.md); notebook a Python moduly |
 | [07](tydny/07/README.md) | Přednáška nedodána. K dispozici je [výtah ze cvičení](tydny/07/prednaska/TEORIE.md). | [BDI agenti v AgentSpeaku a Jasonu](tydny/07/cviceni/SHRNUTI.md) (pracovní list se zadáním) |
 | [08](tydny/08/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/08/prednaska/TEORIE.md) | [BDI agenti v Pythonu: `cleaning-robots` a `gold-miners-II`](tydny/08/cviceni/SHRNUTI.md); nevyplněný notebook |
-| [09](tydny/09/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/09/prednaska/TEORIE.md) | [Multiagentní zpětnovazební učení (Level-Based Foraging)](tydny/09/cviceni/SHRNUTI.md); nevyplněný notebook |
+| [09](tydny/09/README.md) | Přednáška nedodána; [teorie odvozená ze cvičení](tydny/09/prednaska/TEORIE.md) | [Multiagentní zpětnovazební učení (Level-Based Foraging)](tydny/09/cviceni/SHRNUTI.md); řešení úrovní 1–3 doplněno |
 
 Přednášky a cvičení řadíme podle jejich vlastních čísel; jejich témata se ve stejném řádku nemusí shodovat. Tematicky souvisejí přednáška 01 a cvičení 03, přednáška 02 a cvičení 04, přednáška 03 a cvičení 05; cvičení 08 navazuje na cvičení 07; cvičení 09 převádí koordinaci týmu agentů z cvičení 08 do zpětnovazebního učení. Souhrn přednášek ke zkoušce je dostupný jako [Markdown](<zkouska/Cviko 1.md>) a [PDF](<zkouska/Cviko 1.pdf>).
 

@@ -39,7 +39,7 @@ Přednášky 05–09 nebyly dodány. Označení lekcí a cvičení se řídí je
 | BDI jádro v Pythonu, rozšíření architektury agenta, únava a komunikace | [Výtah teorie](../tydny/08/prednaska/TEORIE.md) | Výtah ze cvičení 8 s označeným doplňujícím vysvětlením |
 | `cleaning-robots` v Pythonu a týmová soutěž `gold-miners-II` | [Shrnutí cvičení 8](../tydny/08/cviceni/SHRNUTI.md) | Nevyplněný notebook se zadáním |
 | MDP, Q-učení, Joint-Action Learning, sdílená politika a kritéria optimality v MARL | [Výtah teorie](../tydny/09/prednaska/TEORIE.md) | Výtah ze cvičení 9 s označeným doplňujícím vysvětlením |
-| Level-Based Foraging: kooperativní plánovač, JAL Q-učení a experiment s $\gamma$ | [Shrnutí cvičení 9](../tydny/09/cviceni/SHRNUTI.md) | Nevyplněný notebook se zadáním |
+| Level-Based Foraging: kooperativní plánovač, JAL Q-učení a experiment s $\gamma$ | [Shrnutí cvičení 9](../tydny/09/cviceni/SHRNUTI.md) | Notebook s doplněným řešením a odpověďmi, bez uložených výstupů |
 
 Tyto odkazy nejsou seznamem oficiálních zkouškových okruhů. Materiály k týdnům zůstávají na svém místě, aby se nekopírovaly do několika nejednotných verzí.
 

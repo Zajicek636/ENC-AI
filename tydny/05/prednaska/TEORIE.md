@@ -1,6 +1,6 @@
 # Inteligentní agenti ve Vacuum World 3×3
 
-**Původ:** studijní výtah z [notebooku cvičení 5](../cviceni/xdvora20_2026_ENC_AI_Seminar_05_Lab_Worksheet_Ex.ipynb), jeho teoretického úvodu, zadání a kódu. Samostatná přednáška nebyla dodána. Doplňující vysvětlení a upřesnění implementace jsou označena; původní notebook zůstává beze změn.
+**Původ:** studijní výtah z [notebooku cvičení 5](../cviceni/xdvora20_2026_ENC_AI_Seminar_05_Lab_Worksheet_Ex.ipynb), jeho teoretického úvodu, zadání a kódu. Text vznikl před dodáním přednášky 05, která probírá plánování a BDI. Doplňující vysvětlení a upřesnění implementace jsou označena; původní notebook zůstává beze změn.
 
 [Shrnutí složky](SHRNUTI.md) · [Přehled týdne](../README.md)
 

@@ -1,6 +1,6 @@
 # Vězňovo dilema a evoluční strategie
 
-**Původ:** studijní výtah z [notebooku cvičení 6](../cviceni/2026_ENC_AI_Seminar_06_Veznovo_Dilema_Lab_Worksheet.ipynb), zejména teoretického úvodu, pravidel hry, popisu strategií a simulace. Samostatná přednáška nebyla dodána. Doplňující vysvětlení jsou označena níže; původní cvičení nebylo upraveno.
+**Původ:** studijní výtah z [notebooku cvičení 6](../cviceni/2026_ENC_AI_Seminar_06_Veznovo_Dilema_Lab_Worksheet.ipynb), zejména teoretického úvodu, pravidel hry, popisu strategií a simulace. Text vznikl před dodáním přednášky 06, která probírá UCS, heuristiky a A*. Doplňující vysvětlení jsou označena níže; původní cvičení nebylo upraveno.
 
 [Shrnutí složky](SHRNUTI.md) · [Přehled týdne](../README.md)
 

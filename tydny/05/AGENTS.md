@@ -2,7 +2,8 @@
 
 Platí také [kořenová pravidla](../../AGENTS.md). Orientaci poskytuje [přehled týdne](README.md).
 
-- Dodaným zdrojem je jeden notebook cvičení. Samostatná přednáška dodána nebyla; `prednaska/TEORIE.md` je odvozený studijní text.
+- Zdrojem cvičení je jeden notebook. Dodaná přednáška 05 má 74 stran a týká se plánování a BDI. `prednaska/TEORIE.md` zůstává výtahem ze cvičení, nikoli shrnutím tohoto PDF; oba zdroje rozlišuje `prednaska/SHRNUTI.md`.
+- Zjištěné chyby slidů jsou označené ve shrnutí; PDF kvůli nim neupravuj a chybné znění nepřebírej jako fakt. Jde o obrácené formulace na stranách 63 a 64 a o příliš obecné tvrzení na straně 12.
 - Při importu zachovej všechny buňky, metadata a uložené výstupy notebooku. Neopravuj řešení ani nedoplňuj výzvu A bez samostatného požadavku.
 - Notebook je určen pro Python 3 v Google Colab a používá NumPy, Matplotlib a IPython. Buňky navazují na definice prostředí a agentů v předchozích buňkách. Nejsou potřeba lokální datové soubory ani samostatné moduly; import neinstaluje prostředí a nespouští kód.
 - Benchmark používá generátory `random` i `numpy.random` bez nastavení seedu. Pro každého agenta vytváří nová náhodná prostředí; uložené výsledky nejsou reprodukovaným měřením.

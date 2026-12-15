@@ -2,7 +2,7 @@
 
 [Hlavní rozcestník](../README.md) · [Přehled týdnů](../tydny/README.md)
 
-Prostor pro dodané učící materiály, tematické přehledy, otázky a vlastní poznámky ke zkoušce z ENC-AI. K dispozici je uživatelovo shrnutí přednášek, prezentace lekcí 01–04 a výtahy ze cvičení. Oficiální zkouškové okruhy ani termín závěrečné zkoušky zatím nebyly dodány.
+Prostor pro dodané učící materiály, tematické přehledy, otázky a vlastní poznámky ke zkoušce z ENC-AI. K dispozici je uživatelovo shrnutí přednášek, prezentace lekcí 01–07 a výtahy ze cvičení. Oficiální zkouškové okruhy ani termín závěrečné zkoušky zatím nebyly dodány.
 
 ## Dodané shrnutí přednášek
 
@@ -19,8 +19,11 @@ Navzdory názvu obsahuje souhrn části „Cviko 1“ až „Cviko 5“ a uživa
 | 02 | [Pokročilé techniky, routing a agentní systémy](../tydny/02/prednaska/SHRNUTI.md) | [PDF, 40 stran](../tydny/02/prednaska/2026_Lekce_02_Pokrocile_techniky.pdf) |
 | 03 | [Agenti, prostředí a formulace problému](../tydny/03/prednaska/SHRNUTI.md) | [PDF, 43 stran](../tydny/03/prednaska/Lekce_03-Uvod_do_agentu_a_Vlastnosti_prostredi.pdf) |
 | 04 | [Rozhodování, plánování a BFS/DFS](../tydny/04/prednaska/SHRNUTI.md) | [PDF, 59 stran](../tydny/04/prednaska/2026_Lekce_04_Agent_Decision_Making.pdf) |
+| 05 | [Plánování DLS/IDS/BIDI a architektura BDI](../tydny/05/prednaska/SHRNUTI.md) | [PDF, 74 stran](../tydny/05/prednaska/2026_Lekce_05_CZ_Deterministic_Planovani_BIDI.pdf) |
+| 06 | [UCS, heuristiky a A*](../tydny/06/prednaska/SHRNUTI.md) | [PDF, 106 stran](../tydny/06/prednaska/2026_Lekce_06_CZ_Neinformovane_metody_-_BDI_.pdf) |
+| 07 | [Stochastické prostředí, rozhodovací sítě a MDP](../tydny/07/prednaska/SHRNUTI.md) | [PDF, 70 stran](../tydny/07/prednaska/2026_Lekce_07_CZ_Stochasticke_prostredi.pdf) |
 
-Přednášky 05–09 nebyly dodány. Označení lekcí a cvičení se řídí jejich čísly, nikoli tematickou shodou. Organizační údaje o projektu a zápočtu jsou oddělené ve shrnutích lekcí 03 a 04; neprokazují osobní splnění povinností ani termín závěrečné zkoušky.
+Přednášky 08 a 09 nebyly dodány. Označení lekcí a cvičení se řídí jejich čísly, nikoli tematickou shodou. Organizační údaje o projektu a zápočtu jsou oddělené ve shrnutích lekcí 03–07; neprokazují osobní splnění povinností ani termín závěrečné zkoušky.
 
 ## Výtahy a podklady ze cvičení
 

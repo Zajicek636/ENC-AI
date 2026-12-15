@@ -1,6 +1,6 @@
 # BDI a plány v AgentSpeaku — výtah ze cvičení 07
 
-Výtah vychází z oddílů 1–4 [pracovního listu semináře 07](../cviceni/2026-ENC-AI-CZ_Seminar_07_BDI_Agenti.md). Samostatná přednáška pro tento týden zatím chybí.
+Výtah vychází z oddílů 1–4 [pracovního listu semináře 07](../cviceni/2026-ENC-AI-CZ_Seminar_07_BDI_Agenti.md). Text vznikl před dodáním přednášky 07, která probírá stochastické prostředí; BDI se věnuje [přednáška 05](../../05/prednaska/SHRNUTI.md).
 
 ## Co agent ví a čeho chce dosáhnout
 
